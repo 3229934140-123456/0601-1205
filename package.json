@@ -1,0 +1,26 @@
+{
+  "name": "iot-log-analytics-platform",
+  "version": "1.0.0",
+  "description": "物联网设备日志分析平台后端服务",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node tests/api.test.js"
+  },
+  "keywords": ["iot", "log", "analytics", "device-management"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongoose": "^8.0.3",
+    "cors": "^2.8.5",
+    "helmet": "^7.1.0",
+    "dotenv": "^16.3.1",
+    "express-rate-limit": "^7.1.5",
+    "express-validator": "^7.0.1",
+    "archiver": "^6.0.1",
+    "node-cron": "^3.0.3",
+    "winston": "^3.11.0"
+  }
+}
